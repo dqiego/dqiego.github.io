@@ -1,0 +1,164 @@
+:root {
+  --ink: #1d1f23;
+  --muted: #5b616b;
+  --rule: #e3e5e8;
+  --accent: #1a365d;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18.5px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.page { max-width: 760px; margin: 0 auto; padding: 0 24px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.top {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 22px 0 16px; border-bottom: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 14px;
+}
+.site-name { color: var(--ink); font-weight: 600; letter-spacing: 0.01em; }
+.top nav a { margin-left: 22px; color: var(--muted); }
+.top nav a:hover { color: var(--accent); text-decoration: none; }
+
+.intro { display: flex; align-items: center; gap: 30px; padding: 44px 0 8px; }
+.portrait { width: 170px; height: 170px; border-radius: 50%; object-fit: cover; flex: none; }
+h1 { font-family: var(--serif); font-weight: 500; font-size: 36px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.01em; }
+.position { font-family: var(--sans); font-size: 15px; color: var(--muted); margin: 0 0 14px; line-height: 1.5; }
+.links { font-family: var(--sans); font-size: 14px; margin: 0; }
+.links a { margin-right: 16px; white-space: nowrap; }
+
+.bio { padding-top: 18px; }
+.bio p { margin: 0 0 14px; }
+.fields { font-family: var(--sans); font-size: 14.5px; color: var(--muted); }
+.fields span { text-transform: uppercase; letter-spacing: 0.08em; font-size: 11.5px; font-weight: 600; color: var(--ink); margin-right: 8px; }
+
+section[id] { scroll-margin-top: 16px; }
+h2 {
+  font-family: var(--serif); font-weight: 500; font-size: 27px;
+  margin: 52px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+}
+h3 {
+  font-family: var(--sans); font-size: 11.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted);
+  margin: 30px 0 12px;
+}
+
+.paper { margin: 0 0 18px; }
+.paper .title { margin: 0; font-weight: 500; line-height: 1.35; }
+.paper .meta { margin: 3px 0 0; font-family: var(--sans); font-size: 14px; color: var(--muted); line-height: 1.5; }
+details { margin-top: 4px; }
+summary {
+  font-family: var(--sans); font-size: 13px; color: var(--accent);
+  cursor: pointer; width: fit-content; list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+ "; }
+details[open] summary::before { content: "\2212  "; }
+details p { margin: 6px 0 0; font-size: 16.5px; color: #33373d; padding-left: 14px; border-left: 2px solid var(--rule); }
+
+.wip { margin: 0; padding-left: 18px; }
+.wip li { margin-bottom: 7px; line-height: 1.4; }
+.wip span { font-family: var(--sans); font-size: 14px; color: var(--muted); }
+
+.teach dt { font-weight: 500; margin-top: 20px; }
+.teach dd { margin: 4px 0 0; font-family: var(--sans); font-size: 14.5px; color: #3d4249; line-height: 1.55; }
+.teach dd strong { font-weight: 600; color: var(--ink); }
+.note { font-family: var(--sans); font-size: 14.5px; color: var(--muted); margin-top: 22px; }
+
+footer { margin-top: 60px; padding-top: 16px; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 13px; color: var(--muted); }
+
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .intro { flex-direction: column; align-items: flex-start; gap: 18px; padding-top: 30px; }
+  .portrait { width: 130px; height: 130px; }
+  h1 { font-size: 30px; }
+  .top nav a { margin-left: 14px; }
+}
+
+.top nav a.on { color: var(--ink); font-weight: 500; }
+.pagetitle { font-size: 32px; margin: 40px 0 6px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+.more { margin-top: 22px; border-top: 1px solid var(--rule); padding-top: 18px; }
+.more p { margin: 0 0 8px; }
+.more a { font-weight: 500; }
+.more span { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-left: 12px; }
+.lead { margin: 18px 0 0; }
+.course { margin: 0 0 18px; }
+.course .title { margin: 0; font-weight: 500; line-height: 1.35; }
+.course .meta { margin: 2px 0 0; font-family: var(--sans); font-size: 14px; color: var(--muted); }
+.course .desc { margin: 4px 0 0; font-size: 16.5px; color: #33373d; }
+.terms { margin: 5px 0 0; font-family: var(--sans); font-size: 13.5px; line-height: 1.9; }
+.terms span { color: var(--muted); margin-right: 8px; }
+.terms a { margin-right: 10px; white-space: nowrap; }
+.plain { font-family: var(--sans); font-size: 14.5px; color: #3d4249; line-height: 1.6; margin: 0; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 6px 10px; border: 1px solid var(--accent); font-family: var(--sans); font-size: 14px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.selected { margin-top: 10px; }
+.selected h3 { margin-top: 24px; }
+.selected ul { margin: 0; padding-left: 18px; }
+.selected li { margin-bottom: 7px; line-height: 1.4; }
+.paper:target .title { background: #f3f6fa; box-shadow: -8px 0 0 #f3f6fa, 8px 0 0 #f3f6fa; }
+.paper[id] { scroll-margin-top: 20px; }
+@media print {
+  .top nav, .skip, .more { display: none; }
+  details > p { display: block; }
+  body { font-size: 12pt; }
+  a { color: #000; }
+}
+.site-name { white-space: nowrap; }
+.top nav { white-space: nowrap; }
+@media (max-width: 560px) {
+  .top { font-size: 13px; }
+  .top nav a { margin-left: 12px; }
+}
+.selected span { font-family: var(--sans); font-size: 14px; color: var(--muted); display: block; }
+
+/* v3: adjustments after reviewing comparable sites */
+:root { --bg: #fdfcf9; --panel: #f3f1ea; }
+body { background: var(--bg); }
+.portrait { width: 190px; height: 190px; }
+.bio a, .lead a, .plain a, .note a, .paper .title a, .selected a, footer a, details a {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+.bio a:hover, .lead a:hover, .plain a:hover, .note a:hover, .paper .title a:hover, .selected a:hover, footer a:hover { text-decoration-color: var(--accent); }
+.top nav a.on { box-shadow: 0 2px 0 var(--accent); padding-bottom: 3px; }
+.paper { margin-bottom: 22px; }
+.paper:target .title { background: var(--panel); box-shadow: -8px 0 0 var(--panel), 8px 0 0 var(--panel); }
+.skip:focus { background: var(--bg); }
+@media (max-width: 560px) { .portrait { width: 150px; height: 150px; } }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16171a; --panel: #22242a; --ink: #e6e4df; --muted: #a2a6ae; --rule: #2e3138; --accent: #92b6f0; }
+  .site-name { color: var(--ink); }
+  details p, .course .desc { color: #c9c7c1; }
+  .teach dd, .plain { color: #c2c5cb; }
+}
+@media print { body { background: #fff; } }
+.evals { margin: 4px 0 0; font-family: var(--sans); font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+.evals span { color: var(--ink); font-weight: 500; margin-right: 6px; }
+.evalnote { margin-bottom: 16px; font-size: 13.5px; color: var(--muted); }
+.plainlist { margin: 0; padding-left: 18px; font-family: var(--sans); font-size: 14.5px; line-height: 1.55; }
+.plainlist li { margin-bottom: 6px; }
+@media (prefers-color-scheme: dark) { .plainlist { color: #c2c5cb; } }
+.paper .method { margin: 3px 0 0; font-size: 16.5px; line-height: 1.45; color: #33373d; }
+@media (prefers-color-scheme: dark) { .paper .method { color: #c9c7c1; } }
+/* stronger section breaks on Research and Teaching */
+#research h3, #teaching h3 {
+  font-family: var(--serif); font-size: 23px; font-weight: 500;
+  text-transform: none; letter-spacing: 0; color: var(--ink);
+  margin: 56px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+}
+#research .pagetitle, #teaching .pagetitle { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+#research .pagetitle + h3, #teaching .lead + h3 { margin-top: 34px; }
+.pagetitle { font-size: 36px; }
