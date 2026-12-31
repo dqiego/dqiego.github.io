@@ -162,3 +162,5 @@ body { background: var(--bg); }
 #research .pagetitle, #teaching .pagetitle { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
 #research .pagetitle + h3, #teaching .lead + h3 { margin-top: 34px; }
 .pagetitle { font-size: 36px; }
+.course .note { margin: 6px 0 0; font-size: 16.5px; line-height: 1.5; }
+#teaching .lead + h3 { margin-top: 34px; }
